@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /agent.html
+Disallow: /caption.html
+Sitemap: https://muradmember.vercel.app/sitemap.xml
